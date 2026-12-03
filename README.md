@@ -1,6 +1,6 @@
 ### Exercícios do Arlindo para AED
 
-- [x] 1080.c  
+- [x] [1080.c](1080.c)
 - [x] 1383.c  
 - [x] 1080b.c //usando alocação dinâmica de vetores  
 - [x] 1383b.c //usando alocação dinâmica de matrizes  
