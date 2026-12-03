@@ -1,14 +1,14 @@
 ### Exercícios do Arlindo para AED
 
 - [x] [1080.c](1080.c)
-- [x] 1383.c  
-- [x] 1080b.c //usando alocação dinâmica de vetores  
-- [x] 1383b.c //usando alocação dinâmica de matrizes  
-- [x] 1110.c //usando lista encadeada  
-- [x] 1068.c //usando pilha  
-- [x] 2448.c //usando busca binária  
-- [x] 1062.c  //usando pilha  
-- [x] 1077.c  
+- [x] [1383.c](1383.c)
+- [x] [1080b.c](1080b.c) //usando alocação dinâmica de vetores  
+- [x] [1383b.c](1383b.c) //usando alocação dinâmica de matrizes  
+- [x] [1110.c](1110.c) //usando lista encadeada  
+- [x] [1068.c](1068.c) //usando pilha  
+- [x] [2448.c](2448.c) //usando busca binária  
+- [x] [1062.c](1062.c)  //usando pilha  
+- [x] [1077.c](1077.c)  
 - [ ] 1195.c  
 - [ ] 1194.c  
 - [ ] 1200.c  
