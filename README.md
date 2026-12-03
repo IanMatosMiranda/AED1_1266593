@@ -4,7 +4,7 @@
 - [x] 1383b.c //usando alocação dinâmica de matrizes  
 - [x] 1110.c //usando lista encadeada  
 - [x] 1068.c //usando pilha  
-- [ ] 2448.c //usando busca binária  
+- [x] 2448.c //usando busca binária  
 - [ ] 1062.c  //usando pilha  
 - [x] 1077.c  
 - [ ] 1195.c  
