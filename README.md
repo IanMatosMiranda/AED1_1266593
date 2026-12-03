@@ -5,7 +5,7 @@
 - [x] 1110.c //usando lista encadeada  
 - [x] 1068.c //usando pilha  
 - [x] 2448.c //usando busca binária  
-- [ ] 1062.c  //usando pilha  
+- [x] 1062.c  //usando pilha  
 - [x] 1077.c  
 - [ ] 1195.c  
 - [ ] 1194.c  
