@@ -1,0 +1,23 @@
+- [x] 1080.c  
+- [x] 1383.c  
+- [x] 1080b.c //usando alocação dinâmica de vetores  
+- [x] 1383b.c //usando alocação dinâmica de matrizes  
+- [x] 1110.c //usando lista encadeada  
+- [x] 1068.c //usando pilha  
+- [ ] 2448.c //usando busca binária  
+- [ ] 1062.c  //usando pilha  
+- [x] 1077.c  
+- [ ] 1195.c  
+- [ ] 1194.c  
+- [ ] 1200.c  
+- [ ] 1466.c 
+- [ ] 1082.c  
+- [ ] 1610.c  
+- [ ] 1076.c  
+- [ ] 1191.c  
+- [ ] 1466.c  
+- [ ] 1123.c //Dijkstra  
+- [ ] 1201.c  
+- [ ] 1172.c // usando ponteiros apenas. Sem usar []  
+- [ ] 1557.c // usando alocação dinâmica de matrizes  
+- [ ] 1069.c //usando pilhas
