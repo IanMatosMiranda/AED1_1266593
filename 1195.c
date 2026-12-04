@@ -4,7 +4,7 @@
 // Numero do Problema: 1195
 // Judge Run: https://judge.beecrowd.com/pt/runs/code/50579452
 // Tentativa: 4
-// Codigo Produzido dia: 06/10/2026
+// Codigo Produzido dia: 03/12/2026
 // = = = = = = = = = = = = = = = = = = = = = = = = = = //
 
 // Vou comentar esse código pois foi o mais complicado até agora.
