@@ -17,7 +17,7 @@
 - [x] [1610.c](1610.c) 
 - [x] [1076.c](1076.c)  
 - [x] [1191.c](1191.c)  
-- [ ] 1466.c  
+- [x] [1466.c](1466.c) Repitido???
 - [ ] 1123.c //Dijkstra  
 - [ ] 1201.c  
 - [ ] 1172.c // usando ponteiros apenas. Sem usar []  
