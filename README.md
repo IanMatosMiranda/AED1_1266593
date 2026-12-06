@@ -1,5 +1,5 @@
 ### Exercícios do Arlindo para AED
-
+`Essa lista foi feita com intuito de checkagem pessoal e do próprio professor, todos os arquivos tem hyperlink para facilitar achar cada exericio no meio de tantos arquivos!`
 - [x] [1080.c](1080.c)
 - [x] [1383.c](1383.c)
 - [x] [1080b.c](1080b.c) //usando alocação dinâmica de vetores  
