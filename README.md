@@ -18,7 +18,7 @@
 - [x] [1076.c](1076.c)  
 - [x] [1191.c](1191.c)  
 - [x] [1466.c](1466.c) `Repitido???`
-- [ ] 1123.c //Dijkstra  
+- [x] [1123.c](1123.c) //Dijkstra  
 - [ ] 1201.c  
 - [ ] 1172.c // usando ponteiros apenas. Sem usar []  
 - [ ] 1557.c // usando alocação dinâmica de matrizes  
