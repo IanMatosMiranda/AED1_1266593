@@ -4,7 +4,7 @@
 // Numero do Problema: 1610
 // Judge Run: https://judge.beecrowd.com/pt/runs/code/50589221
 // Tentativa: 8
-// Codigo Produzido dia: 06/10/2026
+// Codigo Produzido dia: 06/12/2026
 // = = = = = = = = = = = = = = = = = = = = = = = = = = //
 
 #include <stdio.h>
