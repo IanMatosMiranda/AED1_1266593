@@ -36,6 +36,7 @@ int main() {
 
     while (scanf("%s %s", vPrefixo, vInfixo) == 2) {
         int size = strlen(vPrefixo);
+        // Caso não pudesse utilizar string.h posso só fazer um for que vai até o '\0' e conta quantos foi até ali
         int preIdx = 0;
 
         imprimirPosfixo(vPrefixo, vInfixo, 0, size - 1, &preIdx);
