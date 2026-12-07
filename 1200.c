@@ -4,7 +4,7 @@
 // Numero do Problema: 1200
 // Judge Run: https://judge.beecrowd.com/pt/runs/code/50586021
 // Tentativa: 4
-// Codigo Produzido dia: 06/10/2026
+// Codigo Produzido dia: 05/12/2026
 // = = = = = = = = = = = = = = = = = = = = = = = = = = //
 
 // Vou comentar o cidog pois esse é outro que ficou um pouco mais enorme
