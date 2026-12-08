@@ -3,7 +3,7 @@
 // Materia: AED I
 // Numero do Problema: 1172
 // Judge Run: https://judge.beecrowd.com/pt/runs/code/50597333
-// Tentativa: 3
+// Tentativa: 2
 // Codigo Produzido dia: 07/12/2026
 // = = = = = = = = = = = = = = = = = = = = = = = = = = //
 
