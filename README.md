@@ -22,4 +22,4 @@
 - [x] [1201.c](1201.c)  
 - [x] [1172.c](1172.c) // usando ponteiros apenas. Sem usar []  
 - [x] [1557.c](1557.c) // usando alocação dinâmica de matrizes  
-- [ ] 1069.c //usando pilhas
+- [x] [1069.c](1069.c) //usando pilhas
